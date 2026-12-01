@@ -83,7 +83,7 @@ The project is in its early testing phase. Open an issue if you find a mistake i
 
 ## License
 
-Copyright (c) 2026 MattTerz26
+Copyright (c) 2026 Matteo Terzano
 
 This project (firmware, wiring diagram and documentation) is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0). The full text is in [LICENSE](LICENSE).
 
