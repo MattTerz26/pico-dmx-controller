@@ -1,0 +1,18 @@
+# Build Arduino / arduino-cli
+build/
+*.bin
+*.elf
+*.uf2
+*.hex
+*.map
+
+# Editor e IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
