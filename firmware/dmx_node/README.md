@@ -31,7 +31,7 @@ Everything is set in `config.h` (IP, universes, pins, timeouts, behaviour). The 
 
 **Art-Net rather than sACN**: QLC+ supports both, but Art-Net has automatic discovery (ArtPoll) and is also used to send DMX IN back to the PC. sACN can be added later.
 
-## Hardware assumptions (to be verified)
+## Hardware assumptions
 
 1. Pinout as in the wiring diagram: W5500 on spi0 (SCK GP18, MOSI GP19, MISO GP16, CS GP17, RST GP20), INT GP21 wired but **not used** (polling, `W5500_USE_INT 0`).
 2. Output MAX485s with **DE/RE tied to VCC**, input with **DE/RE tied to GND** and RO to GP5 through a 1k/2k divider.
